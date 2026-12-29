@@ -74,7 +74,7 @@ def build_bark_payload(
     if clean_site:
         payload["url"] = f"{clean_site}/?date={date_str}"
         if not icon.strip():
-            payload["icon"] = f"{clean_site}/favicon.png"
+            payload["icon"] = f"{clean_site}/icon-512.png"
     if sound.strip():
         payload["sound"] = sound.strip()
     if icon.strip():
