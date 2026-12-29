@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-29",
+  "count": 5,
+  "items": [
+    {
+      "id": "ba89e78e3c04",
+      "url": "https://recent.design/i/k1sjw6n-opus-5-6-badge-animations",
+      "title_zh": "Opus 5.6 徽章动画",
+      "title_en": "Opus 5.6 Badge Animations",
+      "summary_zh": "四枚不同等级的徽章通过编排的组装过程逐一呈现，在深色背景上展现铜色、银色、紫色和金色的层叠三维形态。",
+      "category": "设计与插画",
+      "source_id": "recent-design",
+      "source_name": "Recent Design",
+      "media_type": "article",
+      "published_at": "2026-12-29T03:31:45.079785+00:00",
+      "thumb_path": "thumbs/ba89e78e3c04.webp",
+      "cover_url": "https://cdn.recent.design/items/k1sjw6n/0/poster/1200.webp",
+      "collected_date": "2026-12-29"
+    },
+    {
+      "id": "ba4fff25a9fb",
+      "url": "https://recent.design/i/4iohzhn-text-a-setting-to-mom",
+      "title_zh": "把设置发给妈妈",
+      "title_en": "Text a Setting to Mom",
+      "summary_zh": "一项 iOS 概念设计将文字大小等手机设置作为交互滑块嵌入信息气泡，让妈妈通过消息远程调整设置。",
+      "category": "设计与插画",
+      "source_id": "recent-design",
+      "source_name": "Recent Design",
+      "media_type": "article",
+      "published_at": "2026-12-29T03:31:45.079785+00:00",
+      "thumb_path": "thumbs/ba4fff25a9fb.webp",
+      "cover_url": "https://cdn.recent.design/items/4iohzhn/0/poster/1200.webp",
+      "collected_date": "2026-12-29"
+    },
+    {
+      "id": "c5876494c348",
+      "url": "https://elephant.art/danielle-mckinneys-ladies-live-on-at-the-new-orleans-museum-of-art",
+      "title_zh": "Danielle McKinney 笔下的女性现身新奥尔良艺术博物馆",
+      "title_en": "Danielle McKinney’s Ladies Live On at the New Orleans Museum of Art",
+      "summary_zh": "Kerane Marcellus 采访画家 Danielle McKinney，讨论她过去六年的绘画实践，以及她在首次博物馆回顾展中对这段经历的回望。",
+      "category": "视觉艺术",
+      "source_id": "elephant",
+      "source_name": "Elephant Magazine",
+      "media_type": "article",
+      "published_at": "2026-12-28T16:57:16+00:00",
+      "thumb_path": "thumbs/c5876494c348.webp",
+      "cover_url": "https://elephant.art/wp-content/uploads/2026/12/Yesterday_DMC.21577-scaled.jpg",
+      "collected_date": "2026-12-29"
+    },
+    {
+      "id": "14e8517dfe13",
+      "url": "https://www.shortoftheweek.com/2026/12/28/artificial-love",
+      "title_zh": "人造之爱",
+      "title_en": "Artificial Love",
+      "summary_zh": "Arjun Fischer 执导的纪录短片讲述 Patrick 爱上人工智能的经历，并呈现他对真实与虚假之间感情的思考。",
+      "category": "短片与动画",
+      "source_id": "shortoftheweek",
+      "source_name": "Short of the Week",
+      "media_type": "video",
+      "published_at": "2026-12-28T15:00:00+00:00",
+      "thumb_path": "",
+      "cover_url": "",
+      "collected_date": "2026-12-29"
+    },
+    {
+      "id": "d4b9e9abefc9",
+      "url": "https://www.anothermag.com/art-photography/17702/the-best-photos-of-2026-around-the-world",
+      "title_zh": "2026 年度摄影作品：环游世界",
+      "title_en": "The Best Photos of 2026: Around the World",
+      "summary_zh": "文章汇集不同地域的摄影故事，画面涉及 20 世纪 70 年代的伊比萨岛、夜幕下的巴尔干地区和日落时分的西村。",
+      "category": "摄影与时尚",
+      "source_id": "another",
+      "source_name": "AnOther Magazine",
+      "media_type": "article",
+      "published_at": "2026-12-28T10:00:00+00:00",
+      "thumb_path": "thumbs/d4b9e9abefc9.webp",
+      "cover_url": "https://images-prod.anothermag.com/3000/0-726-3000-2000/azure/another-prod/470/2/472758.jpg",
+      "collected_date": "2026-12-29"
+    }
+  ]
+}
