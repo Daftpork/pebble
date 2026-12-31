@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-31",
+  "count": 4,
+  "items": [
+    {
+      "id": "9ac50a4ffb1f",
+      "url": "https://recent.design/i/w30qrzs-apple-liquid-glass-app-icons",
+      "title_zh": "Apple Liquid Glass 应用图标设计",
+      "title_en": "Apple Liquid Glass App Icons",
+      "summary_zh": "一组采用 Apple Liquid Glass 设计的应用图标，涵盖半透明几何形态、发光元素、插画吉祥物和色彩鲜明的角色形象。",
+      "category": "设计与插画",
+      "source_id": "recent-design",
+      "source_name": "Recent Design",
+      "media_type": "article",
+      "published_at": "2026-12-31T03:08:34.509995+00:00",
+      "thumb_path": "thumbs/9ac50a4ffb1f.webp",
+      "cover_url": "https://cdn.recent.design/items/w30qrzs/0/image/eba788ac8a750afcb75f/2048.webp",
+      "collected_date": "2026-12-31"
+    },
+    {
+      "id": "86aa60e04031",
+      "url": "https://elephant.art/the-things-that-keep-us-looking-ahead-nineteen-creatives-on-2026",
+      "title_zh": "让我们继续向前看的事：19位创作者谈2026年",
+      "title_en": "The Things That Keep Us Looking Ahead: Nineteen Creatives on 2026",
+      "summary_zh": "Jo Rosenthal 采访了19位画家、作家及其他创作者，记录他们在2026年即将结束时对未来的期待，包括和平、完成书稿和与乌鸦交朋友。",
+      "category": "影像与文化",
+      "source_id": "elephant",
+      "source_name": "Elephant Magazine",
+      "media_type": "article",
+      "published_at": "2026-12-30T18:28:39+00:00",
+      "thumb_path": "thumbs/86aa60e04031.webp",
+      "cover_url": "https://elephant.art/wp-content/uploads/2026/12/Party-Girl-2.jpeg",
+      "collected_date": "2026-12-31"
+    },
+    {
+      "id": "5b2f72edca42",
+      "url": "https://www.thisiscolossal.com/2026/12/january-2027-opportunities-open-calls-residencies-grants-for-artists",
+      "title_zh": "2027年1月艺术家机会：公开征集、驻留与资助",
+      "title_en": "January 2027 Opportunities: Open Calls, Residencies, and Grants for Artists",
+      "summary_zh": "文章汇总2027年1月面向艺术家的机会，涵盖公开征集、艺术家驻留项目与资助信息。",
+      "category": "视觉艺术",
+      "source_id": "colossal",
+      "source_name": "Colossal",
+      "media_type": "article",
+      "published_at": "2026-12-30T15:49:02+00:00",
+      "thumb_path": "thumbs/5b2f72edca42.webp",
+      "cover_url": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/aurora-1.jpg",
+      "collected_date": "2026-12-31"
+    },
+    {
+      "id": "a918ccadfa55",
+      "url": "https://www.anothermag.com/design-living/17699/coward-lukas-dhont-queer-war-film-interview",
+      "title_zh": "Lukas Dhont 的《Coward》：以酷儿视角重构战争电影",
+      "title_en": "In Coward, Lukas Dhont Offers a Queer Reimagining of the War Film",
+      "summary_zh": "比利时导演 Lukas Dhont 谈论其以第一次世界大战为背景的爱情电影《Coward》，以及启发影片的士兵异装历史和想象力的作用。",
+      "category": "影像与文化",
+      "source_id": "another",
+      "source_name": "AnOther Magazine",
+      "media_type": "article",
+      "published_at": "2026-12-30T10:00:00+00:00",
+      "thumb_path": "thumbs/a918ccadfa55.webp",
+      "cover_url": "https://images-prod.anothermag.com/1050/119-0-1050-700/azure/another-prod/480/0/480998.jpg",
+      "collected_date": "2026-12-31"
+    }
+  ]
+}
