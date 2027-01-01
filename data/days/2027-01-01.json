@@ -1,0 +1,66 @@
+{
+  "date": "2027-01-01",
+  "count": 4,
+  "items": [
+    {
+      "id": "b5450b9f2823",
+      "url": "https://recent.design/i/t0eo4jp-do-not-disturb-lock-screen",
+      "title_zh": "勿扰模式锁屏",
+      "title_en": "Do Not Disturb Lock Screen",
+      "summary_zh": "这是一款 iPhone 锁屏概念设计：开启勿扰模式后，通知被扫开，应用图标聚拢在旋转的玻璃伞下，背景是一幅暴雨壁纸。",
+      "category": "设计与插画",
+      "source_id": "recent-design",
+      "source_name": "Recent Design",
+      "media_type": "article",
+      "published_at": "2027-01-01T03:18:38.437038+00:00",
+      "thumb_path": "thumbs/b5450b9f2823.webp",
+      "cover_url": "https://cdn.recent.design/items/t0eo4jp/0/poster/1019.webp",
+      "collected_date": "2027-01-01"
+    },
+    {
+      "id": "34af1ef0d68a",
+      "url": "https://www.shortoftheweek.com/2026/12/31/jazz-infernal",
+      "title_zh": "地狱爵士",
+      "title_en": "Jazz Infernal",
+      "summary_zh": "一位年轻的科特迪瓦小号手背负着父亲留下的音乐传承，在蒙特利尔度过了一个充满波折的初夜。",
+      "category": "短片与动画",
+      "source_id": "shortoftheweek",
+      "source_name": "Short of the Week",
+      "media_type": "video",
+      "published_at": "2026-12-31T15:00:00+00:00",
+      "thumb_path": "thumbs/34af1ef0d68a.webp",
+      "cover_url": "https://www.shortoftheweek.com/wp-content/uploads/2026/12/Jaa_clean.avif",
+      "collected_date": "2027-01-01"
+    },
+    {
+      "id": "0d34541e01bb",
+      "url": "https://www.anothermag.com/fashion-beauty/17708/another-loves-julie-kegels-lvmh-prize-nominee",
+      "title_zh": "AnOther 挚爱：Julie Kegels 千变万化的廓形",
+      "title_en": "AnOther Loves: Julie Kegels’ Shape-Shifting Silhouettes",
+      "summary_zh": "Emma Davidson 对话 LVMH 大奖提名者、比利时设计师 Julie Kegels，介绍其对工艺的热爱、趣味性的创作方式以及对形态转变的关注。",
+      "category": "摄影与时尚",
+      "source_id": "another",
+      "source_name": "AnOther Magazine",
+      "media_type": "article",
+      "published_at": "2026-12-31T12:00:00+00:00",
+      "thumb_path": "thumbs/0d34541e01bb.webp",
+      "cover_url": "https://images-prod.anothermag.com/948/0-587-948-632/azure/another-prod/480/1/481107.jpg",
+      "collected_date": "2027-01-01"
+    },
+    {
+      "id": "bab51ae24cd6",
+      "url": "https://www.anothermag.com/art-photography/17705/the-best-photos-series-2026-women-led-projects-harley-weir-petra-collins",
+      "title_zh": "2026 年度摄影作品：女性主导的项目",
+      "title_en": "The Best Photos of 2026: Women-Led Projects",
+      "summary_zh": "文章汇集了七个由女性构思并完成的摄影项目，呈现创作者对女性身份与女性经验的不同视角。",
+      "category": "摄影与时尚",
+      "source_id": "another",
+      "source_name": "AnOther Magazine",
+      "media_type": "article",
+      "published_at": "2026-12-31T09:00:00+00:00",
+      "thumb_path": "thumbs/bab51ae24cd6.webp",
+      "cover_url": "https://images-prod.anothermag.com/1397/0-0-1397-931/azure/another-prod/470/0/470391.jpg",
+      "collected_date": "2027-01-01"
+    }
+  ]
+}
